@@ -15,6 +15,15 @@ Step-by-step upgrade instructions with before/after code live in [MIGRATION.md](
 
 ## [Unreleased]
 
+## [22.0.1] - 2026-12-02
+
+Maintenance release of `ngx-webstorage` and `ngx-webstorage-cross-storage`. No API change.
+
+### Security
+
+* **Build toolchain:** the lockfile is refreshed and `npm audit` reports 0 vulnerabilities.
+  The libraries are built with Angular 22.3.0.
+
 ## [22.0.0] - 2026-08-19
 
 Angular 22 support for `ngx-webstorage` and `ngx-webstorage-cross-storage`.
@@ -103,7 +112,8 @@ clear. Widening it breaks every subscriber, not only implementors. Deferred to v
 
 * **ngx-webstorage / ngx-webstorage-cross-storage:** peer dependencies raised to `@angular/common@^21.0.0` and `@angular/core@^21.0.0`.
 
-[Unreleased]: https://github.com/PillowPillow/ng2-webstorage/compare/v22.0.0...HEAD
+[Unreleased]: https://github.com/PillowPillow/ng2-webstorage/compare/ngx-webstorage@22.0.1...HEAD
+[22.0.1]: https://github.com/PillowPillow/ng2-webstorage/compare/v22.0.0...ngx-webstorage@22.0.1
 [22.0.0]: https://github.com/PillowPillow/ng2-webstorage/compare/v21.0.0...v22.0.0
 [21.0.1]: https://github.com/PillowPillow/ng2-webstorage/commit/746f6e1
 [21.0.0]: https://github.com/PillowPillow/ng2-webstorage/compare/v20.0.0...v21.0.0

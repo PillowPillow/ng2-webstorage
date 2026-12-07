@@ -1,6 +1,6 @@
 {
 	"name": "ngx-webstorage",
-	"version": "22.0.0",
+	"version": "22.0.1",
 	"peerDependencies": {
 		"@angular/common": ">=21.0.0 <23.0.0",
 		"@angular/core": ">=21.0.0 <23.0.0"
